@@ -1,0 +1,2 @@
+model,best_epoch,test_loss,accuracy,precision_macro,recall_macro,f1_macro,best_validation_loss
+BaselineCNN,3,1.2628274166042608,0.519086096405684,0.5285904294484303,0.47169398933748946,0.48465880700881303,1.2861221417530369
