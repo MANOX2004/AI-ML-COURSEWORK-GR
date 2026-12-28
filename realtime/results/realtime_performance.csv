@@ -1,0 +1,8 @@
+Metric,Value
+Total frames,1263
+Total predictions,1358
+Duration (seconds),45.45
+Average FPS,27.79
+Average inference (ms),1.232
+Minimum inference (ms),0.495
+Maximum inference (ms),60.077
