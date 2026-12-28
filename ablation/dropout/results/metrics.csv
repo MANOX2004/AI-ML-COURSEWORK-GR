@@ -1,0 +1,2 @@
+model,dropout_rate,best_epoch,test_loss,accuracy,precision_macro,recall_macro,f1_macro,best_validation_loss
+DropoutCNN,0.5,5,1.254989871891736,0.5203399275564224,0.4265359264351483,0.4290862402009403,0.4220416224535609,1.275993507442388
